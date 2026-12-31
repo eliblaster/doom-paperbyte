@@ -6,7 +6,7 @@ described in Paperbyte's `src/core/plugins/plugin_runtime.hpp`. Licensed
 GPL-2.0-or-later (see LICENSE).
 
 - One game runs per module. Every view (annotation, Markdown embed, Ledger
-  cell, entry) shows that game; the focused view gets the input.
+  cell, sheet) shows that game; the focused view gets the input.
 - No WAD ships with it. Put an IWAD (for example Freedoom's `freedoom1.wad`,
   or your own `doom.wad`/`doom2.wad`) in the plugin's
   `AppDataLocation/plugins/doom/data/wads/`. The game starts within two

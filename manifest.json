@@ -4,6 +4,6 @@
   "version": "0.1.0",
   "apiVersion": 1,
   "license": "GPL-2.0-or-later",
-  "description": "Plays Doom from a WAD you supply, as an annotation, a Markdown embed, a Ledger cell or an entry.",
-  "families": ["annotation", "block", "cell", "entry"]
+  "description": "Plays Doom from a WAD you supply, as an annotation, a Markdown embed, a Ledger cell or a sheet.",
+  "families": ["annotation", "block", "cell", "sheet"]
 }
